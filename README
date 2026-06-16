@@ -1,0 +1,38 @@
+# Princípios GRASP Utilizados
+
+## 1. Creator
+
+O padrão Creator foi aplicado na classe Playlist.
+
+A Playlist é responsável por criar objetos da classe Musica através do método adicionarMusica(). Essa escolha segue o princípio Creator, pois a Playlist possui e gerencia uma coleção de músicas, sendo a classe mais adequada para instanciá-las.
+
+Classe aplicada:
+
+* Playlist
+
+Método aplicado:
+
+* adicionarMusica()
+
+## 2. Controller
+
+O padrão Controller foi aplicado na classe SpotifyController.
+
+Essa classe recebe as ações do usuário e coordena as operações do sistema, delegando responsabilidades para a classe Playlist. Dessa forma, o controle da aplicação fica centralizado e organizado.
+
+Classe aplicada:
+
+* SpotifyController
+
+Métodos aplicados:
+
+* adicionarMusica()
+* listarMusicas()
+* tocarMusica()
+
+## Benefícios Obtidos
+
+* Melhor organização das responsabilidades.
+* Maior facilidade de manutenção.
+* Código mais alinhado aos princípios de orientação a objetos.
+* Menor acoplamento entre as classes.
